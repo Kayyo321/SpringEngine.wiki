@@ -4,11 +4,11 @@ This wiki is a practical reference for building and shipping projects with Sprin
 
 ## Start Here
 
-1. [Getting Started](./getting-started.md)
-2. [Creating Projects, Scenes, and Scripts](./project-workflow.md)
-3. [Scripting Guide (Lua)](./scripting-guide.md)
-4. [Config System Reference](./config-reference.md)
-5. [Example Project Deep Walkthrough](./example-project.md)
+1. [Getting Started](https://github.com/Kayyo321/SpringEngine/wiki/Getting-Started)
+2. [Creating Projects, Scenes, and Scripts](https://github.com/Kayyo321/SpringEngine/wiki/Project-Workflow)
+3. [Scripting Guide (Lua)](https://github.com/Kayyo321/SpringEngine/wiki/Scripting-Guide)
+4. [Config System Reference](https://github.com/Kayyo321/SpringEngine/wiki/Config-Reference)
+5. [Example Project Deep Walkthrough](https://github.com/Kayyo321/SpringEngine/wiki/How-The-Example-Project-Works)
 
 ## Scope Notes
 
